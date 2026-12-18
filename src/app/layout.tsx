@@ -89,6 +89,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en-IN" suppressHydrationWarning className={`${displayFont.variable} ${bodyFont.variable}`}>
       <head>
+        <link rel="preconnect" href="https://ik.imagekit.io" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://player.vimeo.com" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://i.vimeocdn.com" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://f.vimeocdn.com" crossOrigin="anonymous" />

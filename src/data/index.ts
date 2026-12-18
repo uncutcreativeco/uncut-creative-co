@@ -37,7 +37,12 @@ export const legal = legalJson as LegalData
 export const projects = (projectsJson as ProjectsData).projects as Project[]
 export const reels = (reelsJson as ReelsData).reels as Reel[]
 
-export const site = { ...global.site, phones: global.phones }
+const envSiteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, '') ||
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : '') ||
+  (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : '')
+
+export const site = { ...global.site, url: envSiteUrl || global.site.url, phones: global.phones }
 export const socials = global.socials
 export const bookCall = '/book'
 
