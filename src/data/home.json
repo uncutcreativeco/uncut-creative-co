@@ -1,0 +1,320 @@
+{
+  "meta": {
+    "title": "Uncut Creative Media | Video Production & Advertising, Trivandrum",
+    "description": "Creative production house in Trivandrum: TVCs, theatrical ads, short films, music videos and digital marketing.",
+    "image": "/assets/global/IMG-OG.png"
+  },
+  "hero": {
+    "video": {
+      "desktop": {
+        "src": "https://vimeo.com/1255161143/eca0ad884a?fl=tl&fe=ec",
+        "webm": "/assets/home/VID-HERO.webm",
+        "poster": "/assets/home/VID-HERO.webp",
+        "alt": "VID-HERO, Uncut Creative Media showreel placeholder",
+        "ratio": "16/9"
+      },
+      "tall": {
+        "src": "/assets/home/VID-HERO-tall.mp4",
+        "webm": "/assets/home/VID-HERO-tall.webm",
+        "poster": "/assets/home/VID-HERO-tall.webp",
+        "alt": "VID-HERO, Uncut Creative Media vertical showreel placeholder",
+        "ratio": "9/16"
+      },
+      "hd": {
+        "src": "/assets/home/VID-HERO-hd.webm",
+        "webm": "/assets/home/VID-HERO-hd.webm",
+        "poster": "/assets/home/VID-HERO.webp",
+        "alt": "VID-HERO, Uncut Creative Media high definition showreel placeholder",
+        "ratio": "16/9"
+      }
+    },
+    "location": {
+      "prefix": "Based in",
+      "lines": [
+        "Trivandrum, Kerala"
+      ]
+    },
+    "roleLines": [
+      "Video production &",
+      "advertising",
+      "for modern brands"
+    ],
+    "marquee": "UNCUT CREATIVE",
+    "hiddenTitle": "Uncut Creative Media, video production and advertising in Trivandrum",
+    "showreel": {
+      "url": "",
+      "label": "Watch showreel"
+    },
+    "labels": {
+      "rec": "REC",
+      "standby": "STBY",
+      "play": "Play reel",
+      "pause": "Pause showreel",
+      "playToggle": "Play showreel"
+    }
+  },
+  "problem": {
+    "eyebrow": "Sound familiar?",
+    "lines": [
+      "Your brand is better than it looks on screen."
+    ],
+    "pains": [
+      "Ads that look like everyone else's in a crowded market.",
+      "One agency for the concept, another for the edit.",
+      "A good film that never reaches the right audience."
+    ],
+    "answer": "One crew, start to finish: concept, shoot, edit and promotion."
+  },
+  "clients": {
+    "label": "Worked with",
+    "names": [
+      "BHIMA JEWELLERS",
+      "JBL",
+      "SOMANS",
+      "LAMIER MATTRESS",
+      "AVEX CARGO",
+      "RK WEDDING MALL",
+      "CKROWN AERO",
+      "ALAPATT JEWELLERY",
+      "OXYGEN",
+      "ARTECH",
+      "ASHTAMUDI",
+      "BIG FM",
+      "GREEN TV",
+      "COCHIN SMART MISSION",
+      "ARRIVAE",
+      "NANOBAG",
+      "INTERVIEWBETTER",
+      "FOUNDERSBAR",
+      "MANORAMA MUSIC"
+    ]
+  },
+  "workList": {
+    "label": "Work",
+    "slugs": [
+      "bhima-jewellers",
+      "jbl-india",
+      "nano-bag",
+      "somans",
+      "ckrown",
+      "lamier",
+      "avex-cargo",
+      "rk-wedding-mall",
+      "kude-nee"
+    ]
+  },
+  "reels": {
+    "label": "Reels",
+    "slugs": [
+      "bhima-jewellers",
+      "somans",
+      "rk-wedding-mall",
+      "jbl-india",
+      "avex-cargo"
+    ]
+  },
+  "quote": {
+    "text": "We believe every brand has a story worth telling.",
+    "attribution": "Uncut Creative Media."
+  },
+  "gallery": {
+    "rows": [
+      [
+        {
+          "src": "/assets/home/IMG-S1-01.webp",
+          "alt": "",
+          "ratio": "3/4"
+        },
+        {
+          "src": "/assets/home/IMG-S1-02.webp",
+          "alt": "",
+          "ratio": "3/4"
+        },
+        {
+          "src": "/assets/home/IMG-S1-03.webp",
+          "alt": "",
+          "ratio": "3/4"
+        },
+        {
+          "src": "/assets/home/IMG-S1-04.webp",
+          "alt": "",
+          "ratio": "3/4"
+        },
+        {
+          "src": "/assets/home/IMG-S1-05.webp",
+          "alt": "",
+          "ratio": "3/4"
+        },
+        {
+          "src": "/assets/home/IMG-S1-06.webp",
+          "alt": "",
+          "ratio": "3/4"
+        },
+        {
+          "src": "/assets/home/IMG-S1-07.webp",
+          "alt": "",
+          "ratio": "3/4"
+        },
+        {
+          "src": "/assets/home/IMG-S1-08.webp",
+          "alt": "",
+          "ratio": "3/4"
+        },
+        {
+          "src": "/assets/home/IMG-S1-09.webp",
+          "alt": "",
+          "ratio": "3/4"
+        },
+        {
+          "src": "/assets/home/IMG-S1-10.webp",
+          "alt": "",
+          "ratio": "3/4"
+        }
+      ],
+      [
+        {
+          "src": "/assets/home/IMG-S2-01.webp",
+          "alt": "",
+          "ratio": "1/1"
+        },
+        {
+          "src": "/assets/home/IMG-S2-02.webp",
+          "alt": "",
+          "ratio": "1/1"
+        },
+        {
+          "src": "/assets/home/IMG-S2-03.webp",
+          "alt": "",
+          "ratio": "1/1"
+        },
+        {
+          "src": "/assets/home/IMG-S2-04.webp",
+          "alt": "",
+          "ratio": "1/1"
+        },
+        {
+          "src": "/assets/home/IMG-S2-05.webp",
+          "alt": "",
+          "ratio": "1/1"
+        },
+        {
+          "src": "/assets/home/IMG-S2-06.webp",
+          "alt": "",
+          "ratio": "1/1"
+        },
+        {
+          "src": "/assets/home/IMG-S2-07.webp",
+          "alt": "",
+          "ratio": "1/1"
+        },
+        {
+          "src": "/assets/home/IMG-S2-08.webp",
+          "alt": "",
+          "ratio": "1/1"
+        },
+        {
+          "src": "/assets/home/IMG-S2-09.webp",
+          "alt": "",
+          "ratio": "1/1"
+        },
+        {
+          "src": "/assets/home/IMG-S2-10.webp",
+          "alt": "",
+          "ratio": "1/1"
+        },
+        {
+          "src": "/assets/home/IMG-S2-11.webp",
+          "alt": "",
+          "ratio": "1/1"
+        }
+      ]
+    ]
+  },
+  "services": {
+    "label": "Services",
+    "items": [
+      {
+        "title": "AD FILMS",
+        "line": "TVCs, brand films and theatrical ads built around one clear idea and a tight edit."
+      },
+      {
+        "title": "FILMS & MUSIC",
+        "line": "Short films and concept-driven music videos, written, shot and edited in-house."
+      },
+      {
+        "title": "MARKETING",
+        "line": "Social media, digital and influencer marketing that takes your film to the right audience."
+      }
+    ],
+    "link": {
+      "label": "All services →",
+      "to": "/services"
+    }
+  },
+  "process": {
+    "label": "How it works",
+    "steps": [
+      {
+        "title": "Pre-Production",
+        "body": "Concept, script, storyboard, casting and location planning.",
+        "image": {
+          "src": "/assets/home/IMG-P1.webp",
+          "alt": "IMG-P1, Pre-Production placeholder",
+          "ratio": "16/10"
+        }
+      },
+      {
+        "title": "Production",
+        "body": "Direction, shoot, lighting and sound, with one crew from start to finish.",
+        "image": {
+          "src": "/assets/home/IMG-P2.webp",
+          "alt": "IMG-P2, Production placeholder",
+          "ratio": "16/10"
+        }
+      },
+      {
+        "title": "Post-Production",
+        "body": "Editing, colour grading, sound design, animation and VFX, and final delivery.",
+        "image": {
+          "src": "/assets/home/IMG-P3.webp",
+          "alt": "IMG-P3, Post-Production placeholder",
+          "ratio": "16/10"
+        }
+      },
+      {
+        "title": "Promotion",
+        "body": "Taking the finished film to people across TV, cinema and digital platforms.",
+        "image": {
+          "src": "/assets/home/IMG-P4.webp",
+          "alt": "IMG-P4, Promotion placeholder",
+          "ratio": "16/10"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "label": "Questions",
+    "items": [
+      {
+        "q": "What does it cost?",
+        "a": "Every project is quoted after a short call, based on what you need."
+      },
+      {
+        "q": "Do you handle the whole production?",
+        "a": "Yes. The people who write the concept are the same people grading the final film."
+      },
+      {
+        "q": "Which languages do you work in?",
+        "a": "English, Malayalam and Hindi: scripting, directing and finishing."
+      },
+      {
+        "q": "Can one film run on TV and in cinemas?",
+        "a": "Yes. We can build a single film to run on both."
+      },
+      {
+        "q": "Do you also market the film?",
+        "a": "Yes: social media, digital and influencer marketing, and promotional videos."
+      }
+    ]
+  }
+}

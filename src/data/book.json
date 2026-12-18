@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "title": "Book a call | Uncut Creative Media",
+    "description": "Start with a free 30-minute call about your ad film, music video or marketing project.",
+    "image": "/assets/global/IMG-OG.png"
+  },
+  "page": {
+    "eyebrow": "30 minutes · free · no prep needed",
+    "title": "Book a call",
+    "embedUrl": "",
+    "iframeTitle": "Pick a time for a 30-minute call",
+    "fallbackBefore": "No time that works?",
+    "fallbackLink": "Send a message",
+    "fallbackTo": "/contact?call=1",
+    "fallbackAfter": "and we’ll find one."
+  }
+}

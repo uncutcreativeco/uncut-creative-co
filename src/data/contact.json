@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "title": "Contact | Uncut Creative Media, Trivandrum",
+    "description": "Email or call Uncut Creative Media about a TVC, theatrical ad, short film, music video or marketing project.",
+    "image": "/assets/global/IMG-OG.png"
+  },
+  "page": {
+    "eyebrow": "Say hi",
+    "title": "Got a project?",
+    "lead": {
+      "before": "Email us, call us or use the form. Rather talk? ",
+      "linkLabel": "Book a free call",
+      "to": "/book",
+      "after": "."
+    },
+    "formOr": "Or send it from here"
+  },
+  "facts": {
+    "basedIn": "Based in",
+    "phone": "Phone",
+    "elsewhere": "Elsewhere"
+  },
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "service": "What do you need?",
+    "message": "Your message",
+    "website": "Website",
+    "servicePlaceholder": "Pick one (optional)",
+    "messagePlaceholder": "Tell us about your project, and when you need it.",
+    "send": "Send message",
+    "sending": "Sending…",
+    "note": "We only use your details to reply.",
+    "successTitle": "Message sent.",
+    "successBody": "Thanks — we’ll reply within 1–2 business days.",
+    "sendAnother": "Send another",
+    "fallbackError": "The message didn’t send.",
+    "offlineError": "You seem to be offline.",
+    "errorHelp": "Try again, or email",
+    "pipelineMessage": "I’d like a 30-minute call about my project. Good days and times for me: "
+  },
+  "options": [
+    "TVC / Ad film",
+    "Theatrical ad",
+    "Short film",
+    "Music video",
+    "Social media marketing",
+    "Digital marketing",
+    "Influencer marketing",
+    "Promotional video",
+    "Other"
+  ],
+  "messages": {
+    "package": "I’m interested in the {package} package. ",
+    "call": "I’d like a 30-minute call about my project. Good days and times for me: "
+  },
+  "api": {
+    "errors": {
+      "method": "Use POST.",
+      "forbidden": "Forbidden.",
+      "contentType": "Send the form as JSON.",
+      "bodyTooLong": "That message is too long.",
+      "badJson": "Send the form as JSON.",
+      "name": "Add your name.",
+      "email": "That email address doesn’t look right.",
+      "message": "Tell me a bit more about the project (10+ characters).",
+      "tooLong": "{field} field is too long (max {max} characters).",
+      "sendJson": "Send the form as JSON.",
+      "delivery": "The message couldn’t be delivered right now.",
+      "notFound": "Not found."
+    },
+    "email": {
+      "subject": "New enquiry: {service} — {name}",
+      "general": "General",
+      "fromName": "Uncut Creative Media",
+      "fields": {
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone",
+        "service": "Service",
+        "budget": "Budget"
+      },
+      "empty": "—",
+      "footer": "— Sent from the Uncut Creative Media contact form. Reply to this email to answer them directly."
+    }
+  }
+}

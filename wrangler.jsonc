@@ -1,0 +1,27 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "uncut-creative-media",
+  "main": "worker.ts",
+  "compatibility_date": "2026-10-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./.open-next/assets",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "none",
+    "not_found_handling": "none"
+  },
+  "workers_dev": true,
+  "images": {
+    "binding": "IMAGES"
+  },
+  // Add real custom domains only after the temporary .example origin has been replaced.
+  "send_email": [{ "name": "EMAIL" }],
+  "vars": {
+    // Verify this destination in Cloudflare Email Routing before deploying the live form.
+    "CONTACT_TO": "uncutcreative.co@gmail.com",
+    // Reserved launch placeholder; replace with an address on the verified public domain.
+    "CONTACT_FROM": "contact@uncutcreative.example"
+  },
+  "observability": { "enabled": true }
+}

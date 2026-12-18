@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "title": "Video Production & Marketing Services | Uncut Creative Media",
+    "description": "Ad films, theatrical ads, films, music videos and marketing, handled by one crew from concept to promotion.",
+    "image": "/assets/global/IMG-OG.png"
+  },
+  "page": {
+    "eyebrow": "For brands & businesses",
+    "title": "Services",
+    "lead": "Four services. One crew, start to finish.",
+    "tabs": [
+      { "label": "Ad Films", "to": "/services/video" },
+      { "label": "Music Videos", "to": "/services/music-videos" },
+      { "label": "Marketing", "to": "/services/marketing" }
+    ],
+    "navAria": "Services"
+  },
+  "coreServices": ["Ad Films", "Theatrical Ads", "Films & Music", "Marketing"],
+  "packages": {
+    "aria": "Packages",
+    "howAria": "How it works",
+    "processAria": "How it works",
+    "priceLine": "Quoted after a short call",
+    "featuredBadge": "Most complete",
+    "ctaPrefix": "Ask about",
+    "items": [
+      {
+        "id": "ad-film",
+        "name": "Ad Film",
+        "tagline": "Brand films and TV commercials.",
+        "includes": [
+          "Concept, script and storyboard",
+          "Casting and location planning",
+          "Shoot with lighting and sound",
+          "Edit, colour grade and sound design",
+          "Cut for broadcast, OTT and social"
+        ],
+        "service": "TVC / Ad film"
+      },
+      {
+        "id": "theatrical",
+        "name": "Theatrical",
+        "tagline": "Cinema-ready ad films.",
+        "includes": [
+          "Everything in Ad Film",
+          "Scale and pacing built for the big screen",
+          "Cinema sound design",
+          "Animation and VFX as needed"
+        ],
+        "service": "Theatrical ad"
+      },
+      {
+        "id": "full-campaign",
+        "name": "Full Campaign",
+        "tagline": "Film plus promotion.",
+        "featured": true,
+        "includes": [
+          "Everything in Theatrical",
+          "Social media content plans and reels",
+          "Targeted digital campaigns",
+          "Influencer marketing",
+          "Promotional videos for launches, offers and events"
+        ],
+        "service": "Digital marketing"
+      }
+    ]
+  },
+  "artist": {
+    "before": "Artist? We shoot and edit music videos.",
+    "linkLabel": "See the music videos",
+    "to": "/services/music-videos"
+  },
+  "marketing": {
+    "heading": "Beyond the film. Marketing that reaches people.",
+    "blocks": [
+      {
+        "name": "Social Media",
+        "tagline": "Content plans, reels and campaigns built for the platforms your customers actually use."
+      },
+      {
+        "name": "Digital Marketing",
+        "tagline": "Targeted campaigns that take your film to the right audience and keep your brand visible online."
+      },
+      {
+        "name": "Influencer Marketing",
+        "tagline": "Creator partnerships that put your brand in front of engaged, relevant audiences."
+      },
+      {
+        "name": "Promotional Videos",
+        "tagline": "Short, sharp videos for launches, offers and events."
+      }
+    ]
+  },
+  "promoNote": "Every project is quoted after a short call.",
+  "subPages": {
+    "video": {
+      "meta": {
+        "title": "Ad Films & Commercials | Uncut Creative Media",
+        "description": "Brand films, TV commercials and cinema-ready theatrical ads built around one clear idea and a tight edit.",
+        "image": "/assets/global/IMG-OG.png"
+      },
+      "navLabel": "Ad Films",
+      "label": "Ad films & commercials",
+      "title": "Ad Films & Commercials",
+      "lead": "Brand films and TV commercials built around one clear idea and a tight edit, cut for broadcast, OTT and social alike. Theatrical Ads: Cinema-ready ad films with the scale, sound design and pacing to hold a theatre audience before the main feature.",
+      "categories": ["ad-film"],
+      "ask": { "label": "Ask about Ad Films", "service": "TVC / Ad film" },
+      "location": "Kerala",
+      "workSrTitle": "Work",
+      "howLabel": "How it works",
+      "schemaName": "Ad films and commercials"
+    },
+    "music-videos": {
+      "meta": {
+        "title": "Short Films & Music Videos | Uncut Creative Media",
+        "description": "Narrative short films and concept-driven music videos written, shot and edited in-house in Trivandrum.",
+        "image": "/assets/global/IMG-OG.png"
+      },
+      "navLabel": "Music Videos",
+      "label": "Short films & music videos",
+      "title": "Films & Music",
+      "lead": "Narrative short films for festivals and brand storytelling, plus concept-driven music videos across genres and languages. All written, shot and edited in-house.",
+      "categories": ["music-video"],
+      "ask": { "label": "Ask about a music video", "service": "Music video" },
+      "location": "Kerala",
+      "workSrTitle": "Work",
+      "howLabel": "How it works",
+      "schemaName": "Short film and music video production"
+    },
+    "marketing": {
+      "meta": {
+        "title": "Social, Digital & Influencer Marketing | Uncut Creative Media",
+        "description": "Social media, digital and influencer marketing plus promotional videos that take your film to the right audience.",
+        "image": "/assets/global/IMG-OG.png"
+      },
+      "navLabel": "Marketing",
+      "label": "Social, digital & influencer marketing",
+      "title": "Marketing",
+      "lead": "Beyond the film. Marketing that reaches people.",
+      "categories": ["social"],
+      "ask": { "label": "Ask about Marketing", "service": "Digital marketing" },
+      "marketing": true,
+      "location": "Kerala",
+      "workSrTitle": "Work",
+      "howLabel": "How it works",
+      "schemaName": "Creative marketing"
+    }
+  }
+}

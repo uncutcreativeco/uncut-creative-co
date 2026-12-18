@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "title": "Work | Uncut Creative Media",
+    "description": "Selected ad films, TV commercials, theatrical ads, social campaigns and music videos by Uncut Creative Media.",
+    "image": "/assets/global/IMG-OG.png"
+  },
+  "page": {
+    "eyebrow": "Selected work",
+    "title": "Work",
+    "srTitle": "Projects"
+  },
+  "filterAria": "Filter work",
+  "filters": [
+    { "id": "all", "label": "All" },
+    { "id": "ad-film", "label": "Ad films" },
+    { "id": "social", "label": "Social" },
+    { "id": "music-video", "label": "Music video" }
+  ],
+  "casePage": {
+    "meta": {
+      "role": "Role",
+      "client": "For",
+      "details": "Details"
+    },
+    "next": "Next",
+    "allWork": "All work",
+    "workAria": "The work",
+    "nextAria": "Next project",
+    "bookAria": "Book a call",
+    "bookText": "Want something like this?",
+    "videoPlaceholder": "project film placeholder",
+    "related": {
+      "ad-film": { "label": "Need an ad film? See how we work", "to": "/services/video" },
+      "social": { "label": "Need marketing? See how we work", "to": "/services/marketing" },
+      "music-video": { "label": "Need a music video? See how we work", "to": "/services/music-videos" }
+    }
+  }
+}

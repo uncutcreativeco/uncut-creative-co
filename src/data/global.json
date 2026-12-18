@@ -1,0 +1,151 @@
+{
+  "site": {
+    "name": "Uncut Creative Media",
+    "shortName": "UNCUT CREATIVE",
+    "url": "https://uncutcreative.example",
+    "email": "uncutcreative.co@gmail.com",
+    "location": "Thiruvananthapuram, Kerala, India",
+    "footerLocation": "Thiruvananthapuram, Kerala",
+    "description": "Creative production house in Trivandrum: TVCs, theatrical ads, short films, music videos and digital marketing."
+  },
+  "theme": {
+    "color": "#2563eb",
+    "background": "#f5f6fa"
+  },
+  "assets": {
+    "logo": {
+      "src": "/assets/global/IMG-LOGO.webp",
+      "alt": ""
+    },
+    "logoInk": {
+      "src": "/assets/global/IMG-LOGO-ink.webp",
+      "alt": ""
+    },
+    "favicon": {
+      "src": "/assets/global/IMG-FAVICON.png",
+      "alt": ""
+    },
+    "appleTouchIcon": {
+      "src": "/assets/global/IMG-APPLE-TOUCH.png",
+      "alt": ""
+    },
+    "shareImage": {
+      "src": "/assets/global/IMG-OG.png",
+      "alt": "Uncut Creative Media social share image",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "phones": [
+    { "label": "+91 9746220825", "href": "tel:+919746220825" },
+    { "label": "+91 8075692460", "href": "tel:+918075692460" }
+  ],
+  "nav": [
+    { "to": "/work", "label": "Work" },
+    { "to": "/services", "label": "Services" },
+    { "to": "/about", "label": "About" },
+    { "to": "/contact", "label": "Contact" }
+  ],
+  "menu": [
+    { "to": "/", "label": "Home" },
+    { "to": "/work", "label": "Work" },
+    { "to": "/services", "label": "Services" },
+    { "to": "/about", "label": "About" },
+    { "to": "/book", "label": "Book a call" },
+    { "to": "/contact", "label": "Contact" }
+  ],
+  "ctas": {
+    "bookCall": "Book a call",
+    "allWork": "All work",
+    "allServices": "All services →",
+    "sendMessage": "Send a message",
+    "allProjects": "All work"
+  },
+  "labels": {
+    "skipLink": "Skip to content",
+    "brandAria": "{name}, home",
+    "mainNavAria": "Main",
+    "sideMenuAria": "Menu",
+    "navigation": "Navigation",
+    "menu": "Menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "themeToggle": "Switch light or dark mode",
+    "socials": "Socials",
+    "more": "More",
+    "version": "Version",
+    "location": "Location",
+    "phone": "Phone",
+    "socialNavAria": "Social",
+    "siteNavAria": "Site",
+    "copy": { "copied": "Copied", "emailUs": "Email us" },
+    "cursor": { "view": "View", "next": "Next" },
+    "motion": {
+      "aria": "Animations",
+      "note": "Animations are off on this device.",
+      "on": "Turn on",
+      "off": "Keep animations off"
+    }
+  },
+  "footer": {
+    "headline": ["Let’s create", "something", "Uncut"],
+    "version": "2026 Edition",
+    "moreLinks": [
+      { "label": "Music videos", "to": "/services/music-videos" }
+    ],
+    "legalLinks": []
+  },
+  "socials": [],
+  "curtain": {
+    "greetings": ["Hello", "Namaskaram", "Namaste"],
+    "labels": {
+      "/": "Home",
+      "/work": "Work",
+      "/services": "Services",
+      "/services/music-videos": "Music videos",
+      "/services/video": "Ad Films",
+      "/services/marketing": "Marketing",
+      "/book": "Book a call",
+      "/about": "About",
+      "/contact": "Contact"
+    }
+  },
+  "notFound": {
+    "kicker": "404",
+    "title": "Lost in orbit",
+    "body": "That page doesn’t exist, or it moved in the rebuild.",
+    "home": "Back home",
+    "work": "See the work",
+    "aria": "Page not found",
+    "meta": {
+      "title": "Page not found | Uncut Creative Media",
+      "description": "Creative production house in Trivandrum: TVCs, theatrical ads, short films, music videos and digital marketing.",
+      "image": "/assets/global/IMG-OG.png"
+    }
+  },
+  "seo": {
+    "knowsAbout": [
+      "Video production",
+      "TVCs",
+      "Theatrical advertising",
+      "Short films",
+      "Music videos",
+      "Digital marketing"
+    ],
+    "address": {
+      "locality": "Thiruvananthapuram",
+      "region": "Kerala",
+      "country": "IN"
+    },
+    "areaServed": ["Kerala"],
+    "sameAs": []
+  },
+  "manifest": {
+    "name": "Uncut Creative Media",
+    "shortName": "UnCut",
+    "display": "standalone"
+  },
+  "robots": {
+    "disallow": ["/api/"]
+  }
+}

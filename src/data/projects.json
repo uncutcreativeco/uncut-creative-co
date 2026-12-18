@@ -1,0 +1,330 @@
+{
+  "projects": [
+    {
+      "slug": "bhima-jewellers",
+      "title": "BHIMA JEWELLERS",
+      "client": "Bhima Jewellers",
+      "role": "End-to-end production",
+      "summary": "Bhima Jewellers trusted us to bring their ad film to life from start to finish.",
+      "body": [],
+      "category": "ad-film",
+      "kind": "Ad film",
+      "details": [
+        "Concept",
+        "Script",
+        "Shoot",
+        "Edit",
+        "Colour grading",
+        "Sound",
+        "Delivery"
+      ],
+      "cover": {
+        "src": "/assets/projects/IMG-W1.webp",
+        "alt": "BHIMA JEWELLERS project cover"
+      },
+      "video": {
+        "src": "https://vimeo.com/1254937644/467cc9a081?fl=tl&fe=ec",
+        "poster": "/assets/projects/VID-W1.webp",
+        "alt": "BHIMA JEWELLERS ad film",
+        "ratio": "9/16"
+      },
+      "preview": {
+        "src": "https://ik.imagekit.io/xjsryqa6wm/sai_reel_v2%20(1080p).mp4",
+        "poster": "/assets/home/VID-R1.webp",
+        "alt": "BHIMA JEWELLERS reel",
+        "ratio": "9/16"
+      },
+      "links": [
+        {
+          "label": "Watch on Vimeo",
+          "href": "https://vimeo.com/1254937644/467cc9a081?fl=tl&fe=ec"
+        }
+      ]
+    },
+    {
+      "slug": "jbl-india",
+      "title": "JBL INDIA",
+      "client": "JBL India",
+      "role": "Pre-production · Shoot · Animation · VFX · Post-production",
+      "summary": "A multi-film ad campaign for a leading global brand.",
+      "body": [
+        "In pre-production we shaped the creative direction and prepared every film for the shoot. On set we focused on the product and the brand's message. Animation and VFX gave each film its final polish, and we worked closely with the JBL team throughout.",
+        "Result: A campaign that was visually striking, cohesive and extremely well received."
+      ],
+      "category": "ad-film",
+      "kind": "Ad campaign",
+      "details": [
+        "Ad campaign",
+        "Animation",
+        "VFX",
+        "Post-production"
+      ],
+      "cover": {
+        "src": "/assets/projects/IMG-W2.webp",
+        "alt": "JBL INDIA project cover"
+      },
+      "video": {
+        "src": "https://vimeo.com/1254937550/e8ddbb59fb?fl=tl&fe=ec",
+        "poster": "/assets/projects/VID-W2.webp",
+        "alt": "JBL INDIA ad campaign film",
+        "ratio": "9/16"
+      },
+      "preview": {
+        "src": "https://vimeo.com/1254937550/e8ddbb59fb?fl=tl&fe=ec",
+        "poster": "/assets/home/VID-R2.webp",
+        "alt": "JBL INDIA reel",
+        "ratio": "9/16"
+      },
+      "links": []
+    },
+    {
+      "slug": "nano-bag",
+      "title": "NANO BAG",
+      "headline": "A nano bag, made for the big screen",
+      "client": "Nano Bag",
+      "role": "Theatrical ad",
+      "summary": "A theatrical ad for a nano bag, made for the big screen.",
+      "body": [
+        "The ad is currently airing on TV, and the client's early response has been very positive."
+      ],
+      "category": "ad-film",
+      "kind": "Theatrical ad",
+      "details": [
+        "Theatrical ad",
+        "Cinema",
+        "Nano bag"
+      ],
+      "cover": {
+        "src": "/assets/projects/IMG-W3.webp",
+        "alt": "NANO BAG project cover placeholder"
+      },
+      "video": {
+        "src": "https://vimeo.com/1254937617/59517e24e1?fl=tl&fe=ec",
+        "poster": "/assets/projects/VID-W6.webp",
+        "alt": "NANO BAG theatrical ad",
+        "ratio": "2.34/1"
+      },
+      "preview": {
+        "src": "https://vimeo.com/1255142433/f400060a4f?fl=tl&fe=ec",
+        "poster": "/assets/home/VID-R5.webp",
+        "alt": "NANO BAG reel",
+        "ratio": "9/16"
+      },
+      "links": []
+    },
+    {
+      "slug": "somans",
+      "title": "SOMANS LEISURE TOURS",
+      "headline": "Taking a trusted travel brand to the big screen",
+      "client": "Somans Leisure Tours India",
+      "role": "Theatrical ad",
+      "summary": "Somans Leisure Tours India Pvt. Ltd. is Kerala's No. 1 outbound tour operator, 28 years in business, Kerala's first ISO-certified outbound operator, and winner of the Times of India's \"Most Trusted Tour Operator in Kerala\" award.",
+      "body": [
+        "They wanted a theatrical ad with the scale to match that reputation: built for a 40-foot screen, not a feed."
+      ],
+      "category": "ad-film",
+      "kind": "Theatrical ad",
+      "details": [
+        "Theatrical ad",
+        "Cinema",
+        "Travel"
+      ],
+      "cover": {
+        "src": "/assets/projects/IMG-W4.webp",
+        "alt": "SOMANS LEISURE TOURS project cover placeholder"
+      },
+      "video": {
+        "src": "https://vimeo.com/1254937517/990bcd3b8a?fl=tl&fe=ec",
+        "poster": "/assets/projects/VID-W3.webp",
+        "alt": "SOMANS LEISURE TOURS theatrical ad",
+        "ratio": "2.34/1"
+      },
+      "preview": {
+        "src": "https://vimeo.com/1254937505/5a91aea0cc?fl=tl&fe=ec",
+        "poster": "/assets/home/VID-R4.webp",
+        "alt": "SOMANS LEISURE TOURS reel",
+        "ratio": "9/16"
+      },
+      "links": []
+    },
+    {
+      "slug": "ckrown",
+      "title": "CKROWN AERO PILOT ACADEMY",
+      "headline": "A TVC for future pilots",
+      "client": "CKrown Aero Pilot Academy",
+      "role": "TV commercial",
+      "summary": "A TV commercial made to inspire young people who dream of a career in aviation.",
+      "body": [
+        "Shot and edited for broadcast, with strong visuals, a tight edit and one clear message about what it takes to become a pilot."
+      ],
+      "category": "ad-film",
+      "kind": "TV commercial",
+      "details": [
+        "TVC",
+        "Broadcast",
+        "Aviation"
+      ],
+      "cover": {
+        "src": "/assets/projects/IMG-W5.webp",
+        "alt": "CKROWN AERO PILOT ACADEMY project cover placeholder"
+      },
+      "video": {
+        "src": "https://vimeo.com/1254937673/5f76bcf1a0?fl=tl&fe=ec",
+        "poster": "/assets/projects/VID-W4.webp",
+        "alt": "CKROWN AERO PILOT ACADEMY TV commercial",
+        "ratio": "2.39/1"
+      },
+      "preview": {
+        "src": "https://vimeo.com/1254937673/5f76bcf1a0?fl=tl&fe=ec",
+        "poster": "/assets/projects/VID-W4.webp",
+        "alt": "CKROWN AERO PILOT ACADEMY video preview",
+        "ratio": "2.39/1"
+      },
+      "links": []
+    },
+    {
+      "slug": "lamier",
+      "title": "LAMIER MATTRESS",
+      "headline": "One TVC, built for TV and cinema",
+      "client": "Lamier Mattress",
+      "role": "Concept · Shoot · Edit",
+      "summary": "A single film to run on both television and cinemas, handled as one job from concept through shoot to final edit.",
+      "body": [
+        "Result: Since it started airing, Lamier has seen a real uptick in walk-in enquiries."
+      ],
+      "category": "ad-film",
+      "kind": "TV & cinema",
+      "details": [
+        "TVC",
+        "TV",
+        "Cinema"
+      ],
+      "cover": {
+        "src": "/assets/projects/IMG-W6.webp",
+        "alt": "LAMIER MATTRESS project cover placeholder"
+      },
+      "video": {
+        "src": "https://vimeo.com/1254937694/5e3aee5d90?fl=tl&fe=ec",
+        "poster": "/assets/projects/VID-W5.webp",
+        "alt": "LAMIER MATTRESS TVC film 1",
+        "ratio": "1.97/1"
+      },
+      "preview": {
+        "src": "https://vimeo.com/1254937427/7e44ffc116?fl=tl&fe=ec",
+        "poster": "/assets/projects/VID-W5.webp",
+        "alt": "LAMIER MATTRESS TVC film 2",
+        "ratio": "1.99/1"
+      },
+      "links": [
+        {
+          "label": "Watch film 2 on Vimeo",
+          "href": "https://vimeo.com/1254937427/7e44ffc116?fl=tl&fe=ec"
+        }
+      ]
+    },
+    {
+      "slug": "avex-cargo",
+      "title": "AVEX CARGO",
+      "headline": "One message: speed. One audience: the Gulf.",
+      "client": "Avex Cargo",
+      "role": "TV commercial",
+      "summary": "A TV ad for NRI and Gulf-bound customers who need to know a shipment will get there fast.",
+      "body": [
+        "We built the whole film around a single idea, speed. It is currently airing on TV, and the client's early response has been very positive."
+      ],
+      "category": "ad-film",
+      "kind": "TV commercial",
+      "details": [
+        "TVC",
+        "NRI",
+        "Gulf"
+      ],
+      "cover": {
+        "src": "/assets/projects/IMG-W7.webp",
+        "alt": "AVEX CARGO project cover placeholder"
+      },
+      "video": {
+        "src": "https://vimeo.com/1254937617/59517e24e1?fl=tl&fe=ec",
+        "poster": "/assets/projects/VID-W6.webp",
+        "alt": "AVEX CARGO TV commercial",
+        "ratio": "2.34/1"
+      },
+      "preview": {
+        "src": "https://vimeo.com/1255142433/f400060a4f?fl=tl&fe=ec",
+        "poster": "/assets/home/VID-R5.webp",
+        "alt": "AVEX CARGO reel",
+        "ratio": "9/16"
+      },
+      "links": []
+    },
+    {
+      "slug": "rk-wedding-mall",
+      "title": "RK WEDDING MALL",
+      "client": "RK Wedding Mall",
+      "role": "Reels campaign · Digital marketing",
+      "summary": "A Reels campaign and digital marketing, built to reach couples and families on Instagram.",
+      "body": [
+        "Each Reel is shot and edited for short-form viewing, with a strong opening, polished visuals and one clear message."
+      ],
+      "category": "social",
+      "kind": "Reels campaign",
+      "details": [
+        "Reels",
+        "Instagram",
+        "Digital marketing"
+      ],
+      "cover": {
+        "src": "/assets/projects/IMG-W8.webp",
+        "alt": "RK WEDDING MALL project cover placeholder"
+      },
+      "video": {
+        "src": "https://vimeo.com/1254937429/65b4d73450?fl=tl&fe=ec",
+        "poster": "/assets/projects/VID-W7.webp",
+        "alt": "RK WEDDING MALL campaign film",
+        "ratio": "9/16"
+      },
+      "preview": {
+        "src": "https://vimeo.com/1254937430/838b7c4eaf?fl=tl&fe=ec",
+        "poster": "/assets/home/VID-R3.webp",
+        "alt": "RK WEDDING MALL reel",
+        "ratio": "9/16"
+      },
+      "links": []
+    },
+    {
+      "slug": "kude-nee",
+      "title": "KUDE NEE",
+      "headline": "A romantic music video, made for Valentine's Day",
+      "client": "Manorama Music",
+      "role": "Shoot · Edit",
+      "summary": "A music video featuring K.S. Harisankar, released through Manorama Music.",
+      "body": [
+        "It follows a couple choosing to walk life's path together."
+      ],
+      "category": "music-video",
+      "kind": "Music video",
+      "details": [
+        "Music video",
+        "Romance",
+        "Valentine's Day"
+      ],
+      "cover": {
+        "src": "/assets/projects/IMG-W9.webp",
+        "alt": "KUDE NEE project cover placeholder"
+      },
+      "video": {
+        "src": "https://www.youtube.com/watch?v=clgdutCU5G8&list=RDclgdutCU5G8&start_radio=1",
+        "poster": "/assets/projects/VID-W8.webp",
+        "alt": "KUDE NEE music video",
+        "ratio": "16/9"
+      },
+      "preview": {
+        "src": "https://www.youtube.com/watch?v=clgdutCU5G8&list=RDclgdutCU5G8&start_radio=1",
+        "poster": "/assets/projects/VID-W8.webp",
+        "alt": "KUDE NEE music video preview",
+        "ratio": "16/9"
+      },
+      "links": []
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "title": "About | Story, Craft and Reach | Uncut Creative Media",
+    "description": "Meet the Trivandrum filmmakers, editors and marketers behind Uncut Creative Media.",
+    "image": "/assets/global/IMG-OG.png"
+  },
+  "page": {
+    "eyebrow": "About",
+    "title": "Story, craft and reach",
+    "intro": "Uncut Creative Media brings together a passionate team of filmmakers, editors and marketers based in Trivandrum, Kerala. From TVCs and theatrical ads to short films, music videos and marketing campaigns, we give every project the same care, from the first idea to the final frame. We believe every brand has a story worth telling, and we tell it in a way people remember.",
+    "deck": {
+      "url": "",
+      "label": "Download company deck (PDF)"
+    }
+  },
+  "counters": [
+    { "label": "Brands worked with", "source": "clients" },
+    { "label": "Featured projects", "source": "projects" },
+    { "label": "Core services", "source": "coreServices" },
+    { "label": "Languages", "source": "languages" }
+  ],
+  "why": {
+    "title": "Why Uncut Creative",
+    "items": [
+      {
+        "title": "One Crew, Start To Finish",
+        "body": "No hand-offs between agencies. The people who write the concept are the same people grading the final film."
+      },
+      {
+        "title": "Multilingual By Default",
+        "body": "We work comfortably in English, Malayalam and Hindi, in whichever language your audience speaks."
+      },
+      {
+        "title": "Built For Speed, Without Cutting Corners",
+        "body": "A small, senior team means fewer layers between you and the people actually making your film."
+      },
+      {
+        "title": "Real Set Experience, Not A Learning Curve",
+        "body": "Our core team has been making films and ads for years. Uncut is simply the name that experience now works under."
+      }
+    ]
+  },
+  "credits": {
+    "eyebrow": "Selected work",
+    "title": "Credits",
+    "groups": [
+      { "title": "Ad films & TVC", "category": "ad-film" },
+      { "title": "Social", "category": "social" },
+      { "title": "Music video", "category": "music-video" }
+    ]
+  },
+  "tools": {
+    "title": "Tools",
+    "groups": [
+      { "area": "Film", "items": ["Concept", "Script", "Storyboard", "Direction", "Lighting", "Sound"] },
+      { "area": "Post", "items": ["Editing", "Colour grading", "Sound design", "Animation", "VFX"] },
+      { "area": "Marketing", "items": ["Social media", "Digital", "Influencer", "Promotional videos"] }
+    ]
+  },
+  "languages": ["English", "Malayalam", "Hindi"]
+}
