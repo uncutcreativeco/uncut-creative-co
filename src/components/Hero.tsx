@@ -2,7 +2,7 @@
 
 import { Fragment, useEffect, useRef } from 'react'
 import { home } from '@/data'
-import { Viewfinder } from './Viewfinder'
+import { FlowerValley } from './FlowerValley'
 import { reducedMotion } from '@/motion'
 
 /** The name slides across the bottom of the reel; scrolling up reverses it. Still for reduced motion. */
@@ -56,7 +56,7 @@ export function Hero() {
   const hero = home.hero
   return (
     <section className="hero" aria-labelledby="hero-title">
-      <Viewfinder />
+      <FlowerValley />
       <div className="hero-copy">
         <p className="hero-based">
           <span>

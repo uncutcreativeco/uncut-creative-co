@@ -46,10 +46,6 @@ export function useScrollVar<T extends HTMLElement>(ref: RefObject<T | null>, na
 export const useSlide = <T extends HTMLElement>(ref: RefObject<T | null>) =>
   useScrollVar(ref, '--slide', (r, vh) => clamp(-1, 1, (vh / 2 - (r.top + r.height / 2)) / vh))
 
-/** --cover on a pinned hero's stage: 0 at the top of the page, 1 once the next section has slid fully over it. */
-export const useCover = <T extends HTMLElement>(ref: RefObject<T | null>) =>
-  useScrollVar(ref, '--cover', (r, vh) => clamp(0, 1, -r.top / Math.min(vh, 1100)))
-
 /** --p for scroll-lit text: 0 while the element's top is low on screen, 1 once it has risen to 30% of the screen. */
 export const useLit = <T extends HTMLElement>(ref: RefObject<T | null>) =>
   useScrollVar(ref, '--p', (r, vh) => clamp(0, 1, (vh * 0.88 - r.top) / (vh * 0.58)))

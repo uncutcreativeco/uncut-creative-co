@@ -31,6 +31,16 @@ export type NavItem = { to: string; label: string }
 
 export type Category = 'ad-film' | 'social' | 'music-video'
 
+export type Reel = {
+  id: string
+  title: string
+  video: VideoMedia
+}
+
+export type ReelsData = {
+  reels: Reel[]
+}
+
 export type Project = {
   slug: string
   title: string
@@ -143,7 +153,7 @@ export type HomeData = {
   }
   clients: { label: string; names: string[] }
   workList: { label: string; slugs: string[] }
-  reels: { label: string; slugs: string[] }
+  reels: { label: string }
   quote: { text: string; attribution: string }
   gallery: { rows: ImageMedia[][] }
   services: { label: string; items: { title: string; line: string }[]; link: LinkItem }

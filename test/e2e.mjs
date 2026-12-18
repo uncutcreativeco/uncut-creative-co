@@ -15,6 +15,7 @@ const work = load('work')
 const contact = load('contact')
 const book = load('book')
 const { projects } = load('projects')
+const { reels } = load('reels')
 
 const projectFor = (slug) => projects.find((project) => project.slug === slug)
 const countFor = (id) => (id === 'all' ? projects.length : projects.filter((project) => project.category === id).length)
@@ -122,7 +123,7 @@ await p.goto(BASE + '/', { waitUntil: 'load' })
 const reelTop = await p.locator('.reels').evaluate((el) => el.getBoundingClientRect().top + scrollY)
 await p.evaluate((top) => window.scrollTo(0, top - innerHeight - 1200), reelTop)
 await p.waitForTimeout(700)
-check(`all ${home.reels.slugs.length} reel players load ahead of the row`, (await p.locator('.reel-card iframe[data-embed]').count()) === home.reels.slugs.length)
+check(`all ${reels.length} reel players load ahead of the row`, (await p.locator('.reel-card video, .reel-card iframe[data-embed]').count()) === reels.length)
 await p.evaluate(() => document.querySelector('.reels')?.scrollIntoView({ block: 'center' }))
 await p.waitForTimeout(1800)
 const reelsFit = await p.evaluate(() =>
@@ -137,7 +138,7 @@ const reelsFit = await p.evaluate(() =>
     }
   }),
 )
-check('phone reels fill each card with no crop, gap or overflow', reelsFit.length === home.reels.slugs.length && reelsFit.every((r) => Math.abs(r.ratio - 9 / 16) < 0.01 && r.fills && r.inView), JSON.stringify(reelsFit))
+check('phone reels fill each card with no crop, gap or overflow', reelsFit.length === reels.length && reelsFit.every((r) => Math.abs(r.ratio - 9 / 16) < 0.01 && r.fills && r.inView), JSON.stringify(reelsFit))
 check('reels: no console errors', p.errors.length === 0, p.errors.join(' | '))
 await p.close()
 
@@ -153,7 +154,10 @@ await p.close()
 // Home content and interaction counts come straight from the replacement spec.
 p = await newPage()
 await p.goto(BASE + '/', { waitUntil: 'load' })
-check(`home lists ${home.workList.slugs.length} projects and ${home.reels.slugs.length} reels`, (await p.locator('.work-row').count()) === home.workList.slugs.length && (await p.locator('.reel-card').count()) === home.reels.slugs.length)
+check(`home lists ${home.workList.slugs.length} projects and ${reels.length} reels`, (await p.locator('.work-row').count()) === home.workList.slugs.length && (await p.locator('.reel-card').count()) === reels.length)
+check('reels are non-interactive (no link navigation or View hover cursor)', await p.evaluate(() =>
+  [...document.querySelectorAll('.reel-card')].every((card) => card.tagName !== 'A' && !card.hasAttribute('data-cursor')),
+))
 check('supplied logo appears in the header/footer with matching favicon assets', await p.evaluate((assets) => {
   const visible = (selector) => [...document.querySelectorAll(selector)].find((image) => getComputedStyle(image).display !== 'none')
   const header = visible('.brand .mark')

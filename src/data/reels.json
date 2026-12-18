@@ -1,0 +1,54 @@
+{
+  "reels": [
+    {
+      "id": "bhima-jewellers",
+      "title": "BHIMA JEWELLERS",
+      "video": {
+        "src": "https://ik.imagekit.io/xjsryqa6wm/reel%201%20.mp4",
+        "poster": "/assets/home/VID-R1.webp",
+        "alt": "BHIMA JEWELLERS reel",
+        "ratio": "9/16"
+      }
+    },
+    {
+      "id": "sai-reel",
+      "title": "SAI REEL",
+      "video": {
+        "src": "https://ik.imagekit.io/xjsryqa6wm/sai_reel_v2%20(1080p).mp4",
+        "poster": "/assets/home/VID-R4.webp",
+        "alt": "SAI REEL",
+        "ratio": "9/16"
+      }
+    },
+    {
+      "id": "rk-wedding-mall",
+      "title": "RK WEDDING MALL",
+      "video": {
+        "src": "https://ik.imagekit.io/xjsryqa6wm/rk_mall_reel_v1%20(1080p).mp4",
+        "poster": "/assets/home/VID-R3.webp",
+        "alt": "RK WEDDING MALL reel",
+        "ratio": "9/16"
+      }
+    },
+    {
+      "id": "jbl-india",
+      "title": "JBL INDIA",
+      "video": {
+        "src": "https://ik.imagekit.io/xjsryqa6wm/JBL.mp4",
+        "poster": "/assets/home/VID-R2.webp",
+        "alt": "JBL INDIA reel",
+        "ratio": "9/16"
+      }
+    },
+    {
+      "id": "nano-bag",
+      "title": "NANO BAG",
+      "video": {
+        "src": "https://ik.imagekit.io/xjsryqa6wm/nanobag_02_v1%20(1080p).mp4?updatedAt=1797603893071",
+        "poster": "/assets/home/VID-R5.webp",
+        "alt": "NANO BAG reel",
+        "ratio": "9/16"
+      }
+    }
+  ]
+}

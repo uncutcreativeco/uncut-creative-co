@@ -15,6 +15,7 @@ const contact = load('contact')
 const book = load('book')
 const legal = load('legal')
 const { projects } = load('projects')
+const { reels } = load('reels')
 
 const errors = []
 const fail = (where, message) => errors.push(`${where}: ${message}`)
@@ -263,8 +264,6 @@ text(home.workList?.label, 'home.workList.label')
 textList(home.workList?.slugs, 'home.workList.slugs')
 unique(home.workList?.slugs ?? [], 'home.workList.slugs')
 text(home.reels?.label, 'home.reels.label')
-textList(home.reels?.slugs, 'home.reels.slugs')
-unique(home.reels?.slugs ?? [], 'home.reels.slugs')
 if (object(home.quote, 'home.quote')) {
   text(home.quote.text, 'home.quote.text')
   text(home.quote.attribution, 'home.quote.attribution')
@@ -327,10 +326,25 @@ projectList.forEach((project, i) => {
   links(project.links, `${at}.links`)
 })
 
-for (const [key, slugs] of [
-  ['home.workList.slugs', home.workList?.slugs],
-  ['home.reels.slugs', home.reels?.slugs],
-]) {
+const reelIds = new Set()
+const reelList = Array.isArray(reels) ? reels : []
+if (!Array.isArray(reels)) fail('reels', 'must be an array')
+if (reelList.length === 0) fail('reels', 'add at least one reel')
+reelList.forEach((reel, i) => {
+  const at = `reels[${i}]`
+  if (!object(reel, at)) return
+  if (typeof reel.id !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(reel.id)) {
+    fail(`${at}.id`, 'must be a lowercase URL slug such as my-reel')
+  } else if (reelIds.has(reel.id)) {
+    fail(`${at}.id`, `duplicate id "${reel.id}"`)
+  } else {
+    reelIds.add(reel.id)
+  }
+  text(reel.title, `${at}.title`)
+  video(reel.video, `${at}.video`)
+})
+
+for (const [key, slugs] of [['home.workList.slugs', home.workList?.slugs]]) {
   for (const [i, slug] of (slugs ?? []).entries()) {
     if (!projectSlugs.has(slug)) fail(`${key}[${i}]`, `unknown project slug "${slug}"`)
   }
@@ -544,5 +558,5 @@ if (errors.length) {
 }
 
 console.log(
-  `Content check passed: ${projects.length} projects, ${Object.keys(services.subPages ?? {}).length} service pages, ${home.gallery.rows.reduce((n, row) => n + row.length, 0)} gallery images, ${home.clients.names.length} clients.`,
+  `Content check passed: ${projects.length} projects, ${reelList.length} reels, ${Object.keys(services.subPages ?? {}).length} service pages, ${home.gallery.rows.reduce((n, row) => n + row.length, 0)} gallery images, ${home.clients.names.length} clients.`,
 )

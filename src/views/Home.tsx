@@ -5,11 +5,11 @@ import Link from 'next/link'
 import { ContentImage } from '@/components/ContentImage'
 import { Hero } from '@/components/Hero'
 import { Orb } from '@/components/Orb'
-import { Clients, Strip, useCover, useLit } from '@/components/Strip'
+import { Clients, Strip, useLit } from '@/components/Strip'
 import { Video } from '@/components/Video'
 import { WorkList } from '@/components/WorkList'
-import { bookCall, global, home, homeProjects, reelProjects } from '@/data'
-import type { Project } from '@/data/types'
+import { bookCall, global, home, homeProjects, reels } from '@/data'
+import type { Reel } from '@/data/types'
 import { controlEmbed, parseRatio, resolveImage, resolveVideo } from '@/data/media'
 import { reducedMotion } from '@/motion'
 
@@ -28,7 +28,7 @@ function LitWords({ text }: { text: string }) {
 }
 
 /** A row of vertical promos that play only while on screen; reduced motion keeps their first frame. */
-function Reels({ items }: { items: Project[] }) {
+function Reels({ items }: { items: Reel[] }) {
   const ref = useRef<HTMLDivElement>(null)
   const [warm, setWarm] = useState(false)
   // Mount the players before the row is reached so Vimeo has time to paint a first frame; until then the posters show.
@@ -111,23 +111,21 @@ function Reels({ items }: { items: Project[] }) {
         {home.reels.label}
       </h2>
       <div ref={ref} className="reels-row">
-        {items.map((p) => {
-          const preview = resolveVideo(p.preview, { label: p.title, width: 720, height: 1280 })
+        {items.map((r) => {
+          const preview = resolveVideo(r.video, { label: r.title, width: 720, height: 1280 })
           const ratio = parseRatio(preview.ratio) ?? 9 / 16
           return (
-            <Link
-              key={p.slug}
-              href={`/work/${p.slug}`}
+            <div
+              key={r.id}
               className="reel-card"
-              aria-label={p.title}
-              data-cursor={global.labels.cursor.view}
+              aria-label={r.title}
               style={vars({ '--reel-ratio': ratio })}
             >
               <div className="media-fit">
                 {preview.poster && <ContentImage className="reel-poster" src={preview.poster} alt="" width={720} height={1280} sizes="(max-width: 760px) 78vw, 320px" loading="lazy" decoding="async" />}
-                {warm && <Video media={preview} title={p.title} muted loop loading="eager" preload="auto" ariaHidden />}
+                {warm && <Video media={preview} title={r.title} muted loop loading="eager" preload="auto" ariaHidden />}
               </div>
-            </Link>
+            </div>
           )
         })}
       </div>
@@ -140,15 +138,13 @@ function Reels({ items }: { items: Project[] }) {
 }
 
 export function Home() {
-  const stage = useRef<HTMLDivElement>(null)
   const title = useRef<HTMLHeadingElement>(null)
-  useCover(stage)
   useLit(title)
   const problemTitle = home.problem.lines.join(' ')
   return (
     <>
-      {/* The reel pins while the problem slides up over it on its own sheet. */}
-      <div ref={stage} className="hero-stage">
+      {/* The interactive hero stays in normal flow; the problem follows on its own sheet. */}
+      <div className="hero-stage">
         <Hero />
         <div className="hero-sheet">
           <section className="wrap problem" aria-labelledby="problem-title">
@@ -188,7 +184,7 @@ export function Home() {
         </div>
       </section>
 
-      <Reels items={reelProjects} />
+      <Reels items={reels} />
 
       <Strip rows={stripRows} />
 

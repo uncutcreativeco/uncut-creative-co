@@ -5,6 +5,7 @@ import globalJson from './global.json'
 import homeJson from './home.json'
 import legalJson from './legal.json'
 import projectsJson from './projects.json'
+import reelsJson from './reels.json'
 import servicesJson from './services.json'
 import workJson from './work.json'
 import type {
@@ -18,6 +19,8 @@ import type {
   LegalData,
   Project,
   ProjectsData,
+  Reel,
+  ReelsData,
   ServicesData,
   WorkData,
 } from './types'
@@ -32,6 +35,7 @@ export const contact = contactJson as ContactData
 export const book = bookJson as BookData
 export const legal = legalJson as LegalData
 export const projects = (projectsJson as ProjectsData).projects as Project[]
+export const reels = (reelsJson as ReelsData).reels as Reel[]
 
 export const site = { ...global.site, phones: global.phones }
 export const socials = global.socials
@@ -47,7 +51,6 @@ export const byCategory = (category: Category) => projects.filter((p) => p.categ
 
 /** Home and Work refer to projects by slug; a typo is caught by `npm run check-content`. */
 export const homeProjects = home.workList.slugs.map(getProject).filter((p): p is Project => Boolean(p))
-export const reelProjects = home.reels.slugs.map(getProject).filter((p): p is Project => Boolean(p))
 
 export const creditGroups = about.credits.groups.map((group) => ({
   ...group,
